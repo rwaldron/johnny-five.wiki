@@ -16,6 +16,8 @@ We hope this will be a place where new and existing contributors will come to se
 
 **Rainbowduino** Discontinued? [#574](/rwaldron/johnny-five/issues/574)
 
+**Digispark** Production halted? [#1812](/rwaldron/johnny-five/issues/1812), [#1703](/rwaldron/johnny-five/issues/1703)
+
 ------------------
 ### New Classes
 **Sound Generator/Synthesizer Class** [#1410](/rwaldron/johnny-five/issues/1410)
