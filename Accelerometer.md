@@ -122,7 +122,7 @@ new five.Accelerometer({
 });
 ```
 
-![LIS344AL](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/accelerometer-lis344al.png)
+![LIS344AL](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/accelerometer-lis344al.png)
 
 #### MPU6050
 ```js
@@ -137,7 +137,7 @@ new five.Accelerometer({
 });
 ```
 
-![MPU6050](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/accelerometer-mpu6050.png)
+![MPU6050](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/accelerometer-mpu6050.png)
 
 #### ADXL345
 ```js
@@ -151,7 +151,7 @@ new five.Accelerometer({
 });
 ```
 
-![ADXL345](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/accelerometer-adxl345.png)
+![ADXL345](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/accelerometer-adxl345.png)
 
 #### ADXL335
 ```js
@@ -165,7 +165,7 @@ new five.Accelerometer({
 });
 ```
 
-![ADXL335](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/accelerometer-adxl335.png)
+![ADXL335](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/accelerometer-adxl335.png)
 
 #### MMA7361
 ```js
@@ -189,7 +189,7 @@ new five.Accelerometer({
 });
 ```
 
-![MMA7361](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/accelerometer-mma7361.png)
+![MMA7361](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/accelerometer-mma7361.png)
 
 
 #### LSM303C
@@ -204,7 +204,7 @@ new five.Accelerometer({
 });
 ```
 
-![imu-lsm303c.png](https://raw.githubusercontent.com/rwaldron/johnny-five/master/docs/breadboard/imu-lsm303c.png)
+![imu-lsm303c.png](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/imu-lsm303c.png)
 
 ## Usage
 ```js
