@@ -2,7 +2,7 @@
 
 The `Led` class constructs objects that represent a single Led attached to the physical board.
 
-See also: 
+See also:
 
 - [Led.Digits](https://github.com/rwaldron/johnny-five/wiki/led.digits)
 - [Led.Matrix](https://github.com/rwaldron/johnny-five/wiki/led.matrix)
@@ -54,7 +54,7 @@ For Leds that only have on/off states, use a digital pin:
 ## Component Initialization
 
 
-#### LED 
+#### LED
 ```js
 // Just a pin
 var led = new five.Led(13);
@@ -65,17 +65,17 @@ new five.Led({
 });
 ```
 
-![LED](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/led-13.png)
+![LED](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/led-13.png)
 
 #### LED PCA9685
 ```js
 new five.Led({
   controller: "PCA9685",
-  pin: 0, 
+  pin: 0,
 });
 ```
 
-![PCA9685](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/led-PCA9685.png)
+![PCA9685](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/led-PCA9685.png)
 
 ## Usage
 
@@ -106,7 +106,7 @@ board2.on("ready", function() {
 });
 ```
 
-Tinkerkit: 
+Tinkerkit:
 
 ```js
 // Attached to "Output 0"
@@ -131,7 +131,7 @@ board.on("ready", function() {
 
 ## API
 
-- **on()** Turn the led on. 
+- **on()** Turn the led on.
 
   ``` js
   var led = new five.Led(13);
@@ -174,12 +174,12 @@ board.on("ready", function() {
   ```
 
 
-- **brightness(0-255)** Set the brightness of led. This operation will only work with Leds attached to PWM pins. 
+- **brightness(0-255)** Set the brightness of led. This operation will only work with Leds attached to PWM pins.
 
   ```js
   var led = new five.Led(11);
 
-  // This will set the brightness to about half 
+  // This will set the brightness to about half
   led.brightness(128);
   ```
 
@@ -237,7 +237,7 @@ board.on("ready", function() {
   led.pulse(500);
   ```
 
-- **pulse(animation options)** Control the pulse of an LED with [`Animation` options](https://github.com/rwaldron/johnny-five/wiki/animation#segment-properties).  
+- **pulse(animation options)** Control the pulse of an LED with [`Animation` options](https://github.com/rwaldron/johnny-five/wiki/animation#segment-properties).
 
   ```js
   var led = new five.Led(11);

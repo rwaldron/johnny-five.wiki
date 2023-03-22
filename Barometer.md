@@ -62,7 +62,7 @@ new five.Barometer({
 });
 ```
 
-![BMP180](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/multi-bmp180.png)
+![BMP180](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/multi-bmp180.png)
 
 
 #### MPL115A2
@@ -72,7 +72,7 @@ new five.Barometer({
 });
 ```
 
-![MPL115A2](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/multi-mpl115a2.png)
+![MPL115A2](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/multi-mpl115a2.png)
 
 
 #### MPL3115A2
@@ -82,7 +82,7 @@ new five.Barometer({
 });
 ```
 
-![MPL3115A2](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/barometer-mpl3115a2.png)
+![MPL3115A2](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/barometer-mpl3115a2.png)
 
 
 #### MS5611
@@ -92,7 +92,7 @@ new five.Barometer({
 });
 ```
 
-![MS5611](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/multi-MS5611.png)
+![MS5611](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/multi-MS5611.png)
 
 ## Usage
 

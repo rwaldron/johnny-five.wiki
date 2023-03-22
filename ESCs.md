@@ -1,7 +1,7 @@
 The `ESCs` class constructs a collection object containing multiple ESC objects. Any method called on an ESCs object will be called on each member of the ESCs object with the same parameters.
 
 
-See also: 
+See also:
 
 - [ESC](https://github.com/rwaldron/johnny-five/wiki/esc)
 
@@ -53,7 +53,7 @@ board.on("ready", function() {
 });
 ```
 
-![ESCs](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/esc-array.png)
+![ESCs](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/esc-array.png)
 
 Control a single ESC in an ESCs instance:
 ```js
@@ -86,7 +86,7 @@ board.on("ready", function() {
 });
 ```
 
-![Two Controllers](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/escs-2-controllers.png)
+![Two Controllers](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/escs-2-controllers.png)
 
 Using ESC objects in ESCs:
 ```js

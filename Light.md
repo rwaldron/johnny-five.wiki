@@ -50,13 +50,13 @@ This list will continue to be updated as more devices are confirmed.
 new five.Light("A0");
 ```
 
-![HTU21D](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/photoresistor.png)
+![HTU21D](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/photoresistor.png)
 
 
 
 ## Usage
 
-#### Analog Light 
+#### Analog Light
 
 ```js
 var five = require("johnny-five");
@@ -75,12 +75,12 @@ board.on("ready", function() {
 ## API
 
 
-- **within(range, handler)** When value is within the provided range, execute callback. 
+- **within(range, handler)** When value is within the provided range, execute callback.
   ```js
   var light = new five.Light("A0");
 
   light.within([ 0.10, 0.20 ], function() {
-    
+
     // This is called when the light's value property falls within 100-200
 
   });
@@ -88,7 +88,7 @@ board.on("ready", function() {
 
 ## Events
 
-- **change** The "change" event is emitted whenever the value of the light changes more than the threshold value allows. 
+- **change** The "change" event is emitted whenever the value of the light changes more than the threshold value allows.
 - **data** The "data" event is fired as frequently as the user defined `freq` will allow in milliseconds.
 
 

@@ -20,7 +20,7 @@ The `Led.RGB` class constructs objects that represent an RGB Led.
   | pins     | Object  | See **pins** table below | | Yes (either)      |
   | pins     | Array  | See **pins** table below | | Yes (either)      |
   | isAnode  | Boolean | `true`, `false`. Set this to true to indicate the LED is a common anode LED. Defaults to false, indicating a common cathode LED. | | no       |
-  | controller  | String  | DEFAULT, PCA9685, BLINKM. Controller interface type. | `"DEFAULT"` | no |                                           
+  | controller  | String  | DEFAULT, PCA9685, BLINKM. Controller interface type. | `"DEFAULT"` | no |
   </span>
 
   * **pins** (Object)
@@ -77,7 +77,7 @@ new five.Led.RGB({
 new five.Led.RGB([6, 5, 3]);
 ```
 
-![led rgb](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/led-rgb.png)
+![led rgb](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/led-rgb.png)
 
 
 #### LED RGB Anode
@@ -100,7 +100,7 @@ new five.Led.RGB({
 });
 ```
 
-![led rgb anode](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/led-rgb-anode.png)
+![led rgb anode](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/led-rgb-anode.png)
 
 
 #### LED RGB PCA9685
@@ -123,9 +123,9 @@ new five.Led.RGB({
 
 ```
 
-![Tessel PCA9685](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/led-rgb-pca9685-tessel.png)
+![Tessel PCA9685](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/led-rgb-pca9685-tessel.png)
 
-![Arduino PCA9685](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/led-rgb-PCA9685.png)
+![Arduino PCA9685](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/led-rgb-PCA9685.png)
 
 
 
@@ -138,9 +138,9 @@ new five.Led.RGB({
 
 ```
 
-![BlinkM](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/led-blinkm-basic-tessel.png)
+![BlinkM](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/led-blinkm-basic-tessel.png)
 
-![BlinkM](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/led-blinkm-basic-arduino.png)
+![BlinkM](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/led-blinkm-basic-arduino.png)
 
 ## Usage
 
@@ -175,21 +175,21 @@ board.on("ready", function() {
 - **on()** Turn the led on, honoring any previous color value
   ```js
   var led = new five.Led.RGB([9, 10, 11]);
-  
+
   led.on();
   ```
 
 - **off()** Turn the Led off.
   ```js
   var led = new five.Led.RGB([9, 10, 11]);
-  
+
   led.off();
   ```
 
 - **color(value)** Sets the Led color. If no value is supplied, it returns a copy of the state value.
   ```js
   var led = new five.Led.RGB([9, 10, 11]);
-  
+
   led.color("#ff00ff");
 
   console.log( led.color() );
@@ -207,12 +207,12 @@ board.on("ready", function() {
 - **intensity(value)** Sets the overall intensity or "brightness" of the Led. Maintains current color state. If no value is supplied, it returns the current intensity value.
   ```js
   var led = new five.Led.RGB([9, 10, 11]);
-  
+
   // Set the initial color (red)
   led.color("#ff0000");
-  
+
   ...Sometime later...
-  
+
   // Stays red, but at 30% intensity
   led.intensity(30);
 
@@ -224,7 +224,7 @@ board.on("ready", function() {
 
   led.toggle();
   ```
-  
+
 - **strobe(ms)** Strobe/Blink the Led on/off in phases over `ms`. This is an **interval** operation and can be stopped by calling `led.stop()`, however that will not necessarily turn it "off". Defaults to 500ms.
   ```js
   var led = new five.Led.RGB([9, 10, 11]);
@@ -236,12 +236,12 @@ board.on("ready", function() {
 - **stop(ms)** For **interval** operations, call `stop` to stop the interval. `stop` does not necessarily turn "off" the Led, in order to fully shut down an Led, a program must call `stop().off()`.
   ```js
   var led = new five.Led.RGB([9, 10, 11]);
-  
+
   // Blink from on to off in 500ms phases
   led.strobe(500);
-  
+
   ...Sometime later...
-  
+
   led.stop();
 
   ```

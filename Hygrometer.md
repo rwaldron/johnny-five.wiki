@@ -60,10 +60,10 @@ new five.Hygrometer({
 });
 ```
 
-![HTU21D](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/temperature-HTU21D-F.png)
-![HTU21D](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/temperature-HTU21D.png)
-![HTU21D](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/tessel-temperature-HTU21D-F.png)
-![HTU21D](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/tessel-temperature-HTU21D.png)
+![HTU21D](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/temperature-HTU21D-F.png)
+![HTU21D](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/temperature-HTU21D.png)
+![HTU21D](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/tessel-temperature-HTU21D-F.png)
+![HTU21D](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/tessel-temperature-HTU21D.png)
 
 
 #### HIH6130
@@ -73,7 +73,7 @@ new five.Hygrometer({
 });
 ```
 
-![HIH6130](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/multi-HIH6130.png)
+![HIH6130](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/multi-HIH6130.png)
 
 
 #### SI7020
@@ -84,7 +84,7 @@ new five.Hygrometer({
 });
 ```
 
-![SI7020](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/temperature-SI7020.png)
+![SI7020](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/temperature-SI7020.png)
 
 #### SI7021
 
@@ -94,7 +94,7 @@ new five.Hygrometer({
 });
 ```
 
-![SI7021](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/multi-SI7021.png)
+![SI7021](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/multi-SI7021.png)
 
 #### TH02
 
@@ -104,7 +104,7 @@ new five.Hygrometer({
 });
 ```
 
-![TH02](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/multi-TH02.png)
+![TH02](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/multi-TH02.png)
 
 
 
@@ -115,7 +115,7 @@ new five.Hygrometer({
 });
 ```
 
-![DHT11_I2C_NANO_BACKPACK](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/multi-DHT11_I2C_NANO_BACKPACK.png)
+![DHT11_I2C_NANO_BACKPACK](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/multi-DHT11_I2C_NANO_BACKPACK.png)
 
 
 
@@ -126,7 +126,7 @@ new five.Hygrometer({
 });
 ```
 
-![DHT21_I2C_NANO_BACKPACK](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/multi-DHT21_I2C_NANO_BACKPACK.png)
+![DHT21_I2C_NANO_BACKPACK](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/multi-DHT21_I2C_NANO_BACKPACK.png)
 
 
 
@@ -137,7 +137,7 @@ new five.Hygrometer({
 });
 ```
 
-![DHT22_I2C_NANO_BACKPACK](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/multi-DHT22_I2C_NANO_BACKPACK.png)
+![DHT22_I2C_NANO_BACKPACK](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/multi-DHT22_I2C_NANO_BACKPACK.png)
 
 
 

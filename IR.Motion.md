@@ -20,11 +20,11 @@ The `IR.Motion` class constructs an object that represents a single Passive Infr
 ## Shape
 
 ```
-{ 
+{
   id: A user definable id value. Defaults to a generated uid
   pin: The pin address that the Sensor is attached to
   value: Digital state reading (0 or 1). READONLY
-  isCalibrated: Boolean flag indicating calibration state of motion sensor 
+  isCalibrated: Boolean flag indicating calibration state of motion sensor
 }
 ```
 
@@ -43,7 +43,7 @@ var motion = new five.IR.Motion({
 });
 ```
 
-![IR.Motion](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/ir-motion.png)
+![IR.Motion](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/ir-motion.png)
 
 ## Usage
 ```js

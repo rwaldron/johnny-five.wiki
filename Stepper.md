@@ -19,7 +19,7 @@ Stepper motors generally require significantly involved hardware setup (that is,
   | direction   | constant    | `five.Stepper.DIRECTION.CW`, `five.Stepper.DIRECTION.CCW` | | no<sup>2</sup>  |
   </span>
 
-### Pins 
+### Pins
 
 | Config | As Object  | As Array |
 |--------|------------|----------|
@@ -29,17 +29,17 @@ Stepper motors generally require significantly involved hardware setup (that is,
 
 
 
-1. The **pins** property is required, but can be EITHER an object or an array.  
+1. The **pins** property is required, but can be EITHER an object or an array.
 2. The **direction** property is not required, but if it is undefined then Stepper.step() will do nothing.
 
 ## Shape
 
 ```
-{ 
+{
   id: A user definable id value. Defaults to a generated uid
   pins: Object containing the pin addresses for the Stepper
   rpm: Revolutions per minute, used to calculate speed. Defaluts to 180
-  direction: 
+  direction:
   speed:
   accel:
   decel:
@@ -53,7 +53,7 @@ Stepper motors generally require significantly involved hardware setup (that is,
 
 ```js
 // Create a stepper motor
-// 
+//
 //   - Step on pin 11
 //   - Direction on pin 12
 //   - Steps per revolution: 200
@@ -94,10 +94,10 @@ five.Stepper({
   type: five.Stepper.TYPE.DRIVER
   stepsPerRev: number,
   pins: [ step, dir ]
-}); 
+});
 ```
 
-![Stepper.Stepper.TYPE.DRIVER](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/stepper-easy-driver.png)
+![Stepper.Stepper.TYPE.DRIVER](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/stepper-easy-driver.png)
 
 #### TWO WIRE
 
@@ -117,9 +117,9 @@ five.Stepper({
   type: five.Stepper.TYPE.TWO_WIRE
   stepsPerRev: number,
   pins: [ motor1, motor2 ]
-}); 
+});
 ```
- 
+
 
 #### FOUR WIRE
 
@@ -141,10 +141,10 @@ five.Stepper({
   type: five.Stepper.TYPE.FOUR_WIRE
   stepsPerRev: number,
   pins: [ motor1, motor2, motor3, motor4 ]
-}); 
+});
 ```
 
-![Stepper.Stepper.TYPE.DRIVER](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/stepper-driver.png)
+![Stepper.Stepper.TYPE.DRIVER](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/stepper-driver.png)
 
 ## Usage
 
@@ -164,8 +164,8 @@ board.on("ready", function() {
   });
 });
 ```
- 
- 
+
+
 ## API
 
 - **step(stepsOrOpts, callback)** Move a stepper motor.

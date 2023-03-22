@@ -2,7 +2,7 @@ The `Servos` class constructs a collection object containing multiple servo obje
 
 Once instantiated, a Servos object is static. You may not ```push()``` additional Servo instances onto the array.
 
-See also: 
+See also:
 
 - [Servo](https://github.com/rwaldron/johnny-five/wiki/servo)
 
@@ -31,10 +31,10 @@ new five.Servos([9, 10, 11]);
 // Create two customized servos
 //
 new five.Servos([{
-  pin: 9, 
+  pin: 9,
   center: true
 }, {
-  pin: 10, 
+  pin: 10,
   range: [20,140],
   startAt: 20
 }]);
@@ -57,7 +57,7 @@ board.on("ready", function() {
 });
 ```
 
-![servos](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/servos.png)
+![servos](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/servos.png)
 
 Control a single servo in a Servos instance:
 ```js
@@ -90,7 +90,7 @@ board.on("ready", function() {
 });
 ```
 
-![Two Controllers](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/servos-two-controllers.png)
+![Two Controllers](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/servos-two-controllers.png)
 
 Using Servo objects in Servos:
 ```js

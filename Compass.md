@@ -62,7 +62,7 @@ new five.Compass({
   controller: "BNO055"
 });
 ```
-![BNO055](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/imu-bno055.png)
+![BNO055](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/imu-bno055.png)
 
 
 #### HMC6352
@@ -72,7 +72,7 @@ new five.Compass({
   controller: "HMC6352"
 });
 ```
-![HMC6352](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/compass-hmc6352.png)
+![HMC6352](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/compass-hmc6352.png)
 
 #### HMC5883L
 
@@ -81,7 +81,7 @@ new five.Compass({
   controller: "HMC5883L"
 });
 ```
-![HMC5883L](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/compass-hmc5883l.png)
+![HMC5883L](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/compass-hmc5883l.png)
 
 #### MAG3110
 
@@ -90,7 +90,7 @@ new five.Compass({
   controller: "MAG3110"
 });
 ```
-![MAG3110](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/compass-MAG3110.png)
+![MAG3110](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/compass-MAG3110.png)
 
 
 #### LSM303C

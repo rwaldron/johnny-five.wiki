@@ -4,7 +4,7 @@ The `Expander` class constructs objects that represent a single I2C IO Expander 
 - To add "Analog Read" (ADC) capabilities to your Raspberry Pi project, use either:
   - `PCF8591`
   - `GROVEPI`
-- To add "Servo Write" (60Hz PWM) capabilities to your Raspberry Pi or pcDuino project, use either: 
+- To add "Servo Write" (60Hz PWM) capabilities to your Raspberry Pi or pcDuino project, use either:
   - `PCA9685`
   - `GROVEPI`
 - To add "Ping Read" capabilities (`Proximity` instances for HCSR04, Ultrasonic Ping, Parallax Ping, etc.) to your Raspberry Pi project, use:
@@ -161,7 +161,7 @@ new five.Expander({
 });
 ```
 
-![MCP23017](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/expander-MCP23017-basic.png)
+![MCP23017](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/expander-MCP23017-basic.png)
 
 
 #### MCP23008
@@ -188,7 +188,7 @@ new five.Expander({
 });
 ```
 
-![MCP23008](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/expander-MCP23008-basic.png)
+![MCP23008](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/expander-MCP23008-basic.png)
 
 #### PCF8574
 ```js
@@ -214,7 +214,7 @@ new five.Expander({
 });
 ```
 
-![PCF8574](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/expander-PCF8574-basic.png)
+![PCF8574](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/expander-PCF8574-basic.png)
 
 
 #### PCF8575
@@ -241,7 +241,7 @@ new five.Expander({
 });
 ```
 
-![PCF8575](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/expander-PCF8575-basic.png)
+![PCF8575](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/expander-PCF8575-basic.png)
 
 
 #### PCA9685
@@ -268,7 +268,7 @@ new five.Expander({
 });
 ```
 
-![PCA9685](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/led-PCA9685.png)
+![PCA9685](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/led-PCA9685.png)
 
 
 
@@ -296,7 +296,7 @@ new five.Expander({
 });
 ```
 
-![PCF8591](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/expander-PCF8591.png)
+![PCF8591](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/expander-PCF8591.png)
 
 
 #### 74HC595
@@ -314,7 +314,7 @@ new five.Expander({
 });
 ```
 
-![74HC595](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/expander-74HC595.png)
+![74HC595](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/expander-74HC595.png)
 
 
 
@@ -344,7 +344,7 @@ new five.Expander({
 ```
 
 
-![CD74HC4067](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/expander-CD74HC4067-14-pots.png)
+![CD74HC4067](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/expander-CD74HC4067-14-pots.png)
 
 
 
@@ -380,7 +380,7 @@ board.on("ready", function() {
 });
 ```
 
-![PCA9685](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/led-PCA9685.png)
+![PCA9685](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/led-PCA9685.png)
 
 
 #### Example: Digital Input & Output
@@ -416,7 +416,7 @@ board.on("ready", function() {
 });
 ```
 
-![PCF8575 Led & Button](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/expander-PCF8575-led-button.png)
+![PCF8575 Led & Button](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/expander-PCF8575-led-button.png)
 
 ## API
 

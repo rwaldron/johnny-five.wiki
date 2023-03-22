@@ -2,7 +2,7 @@ The `Led.Digits` class constructs an object that may represent one or more (chai
 
 \* Support for varying segment devices is in progress.
 
-Known supported devices: 
+Known supported devices:
 
 - [Sunkee MAX7219 with 8-Digit LED Display Module](http://www.amazon.com/Sunkee-MAX7219-8-Digit-Display-Module/dp/B00D3J04JC/)
 - [5V MAX7219 8-Digit Red LED Display Module 7 Segment Digital Tube For Arduino MCU](http://www.amazon.com/MAX7219-8-Digit-Display-Segment-Digital/dp/B00IHQ7STK)
@@ -49,7 +49,7 @@ new five.Led.Digits({
 });
 ```
 
-![Led.Digits](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/led-digits-clock.png)
+![Led.Digits](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/led-digits-clock.png)
 
 
 #### HT16K33
@@ -60,7 +60,7 @@ new five.Led.Digits({
 });
 ```
 
-![Led.Digits](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/led-digits-clock-HT16K33.png)
+![Led.Digits](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/led-digits-clock-HT16K33.png)
 
 
 ## Usage
@@ -145,7 +145,7 @@ NOTE: An `Led.Digits` instance can represent up to 8 chained devices (1 device c
 - **draw(device index, position, character)** Draw a `character` to a digit `position` (0-7) on a device at the specified `device index`.
   - **This is probably not the API you want to use. See `print(string)` below**
 
-  - Valid `character` values: 
+  - Valid `character` values:
 
     - A single number
     - A single number or character string
@@ -178,8 +178,8 @@ NOTE: An `Led.Digits` instance can represent up to 8 chained devices (1 device c
 
     ![](https://raw.githubusercontent.com/rwaldron/johnny-five/master/docs/breadboard/4-digit-7-segment-draw-003.png)
 
-- **print(string)** Display a string across available digits. 
-  - If a colon `:` is present on the display unit, then it is treated as a single character. That means that a 4 digit display that includes a colon will be treated as a 5 character display. 
+- **print(string)** Display a string across available digits.
+  - If a colon `:` is present on the display unit, then it is treated as a single character. That means that a 4 digit display that includes a colon will be treated as a 5 character display.
     ```js
     digits.print("12:00"); // display the colon
     ```
@@ -195,14 +195,14 @@ NOTE: An `Led.Digits` instance can represent up to 8 chained devices (1 device c
     ```
     ![](https://raw.githubusercontent.com/rwaldron/johnny-five/master/docs/breadboard/4-digit-7-segment-with-colon-001.png)
 
-  - Periods following a digit are **not** considered a character, they are interpreted as being part of the preceding character. 
+  - Periods following a digit are **not** considered a character, they are interpreted as being part of the preceding character.
     ```js
-    digits.print("0.0.0.0."); 
+    digits.print("0.0.0.0.");
     ```
     ![](https://raw.githubusercontent.com/rwaldron/johnny-five/master/docs/breadboard/4-digit-7-segment-print-003.png)
 
     ```js
-    digits.print("0.0.:0.0."); 
+    digits.print("0.0.:0.0.");
     ```
     ![](https://raw.githubusercontent.com/rwaldron/johnny-five/master/docs/breadboard/4-digit-7-segment-print-004.png)
 
@@ -211,7 +211,7 @@ NOTE: An `Led.Digits` instance can represent up to 8 chained devices (1 device c
 `Led.Digits.DIGIT_CHARS`
 
 ```
-0 1 2 3 4 5 6 7 8 9   
+0 1 2 3 4 5 6 7 8 9
 ! .
 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z
 a b c d e f g h i j k l m n o p q r s t u v w x y z

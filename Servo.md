@@ -3,7 +3,7 @@
 
 The `Servo` class constructs objects that represent a single Servo attached to the physical board. This class is designed to work well with both **Standard** and **Continuous** rotation servos.
 
-See also: 
+See also:
 
 - [Servos](https://github.com/rwaldron/johnny-five/wiki/servos)
 
@@ -21,7 +21,7 @@ See also:
   | pwmRange      | Array          | `[ min, max ]` The pulse width range in microseconds. | `[600, 2400]`                      | no       |
   | deviceRange   | Array          | `[ min, max ]` The physical range of the servo in degrees. | `[0, 180]`      | no       |
   | type          | String         | `“standard”`, `“continuous”`. The type of servo being created. | `“standard”`           | no       |
-  | startAt       | Number         | Any number within the deviceRange. Degrees to initialize the servo at.                               |       |   no 
+  | startAt       | Number         | Any number within the deviceRange. Degrees to initialize the servo at.                               |       |   no
   | offset        | Number        | A positive or negative value to adjust the servo. | `false`              | no       |
   | invert        | Boolean        | `true` or `false`. Optionally Invert servo movement.| `false`              | no       |
   | center        | Boolean        | `true` or `false`. Optionally center the servo on initialization. | `false` | no       |
@@ -34,14 +34,14 @@ See also:
   |----------|---------|-------------------------|----------|----------|
   | debug    | Boolean | `true` or `false`. Set servo to debug mode | `false` | no       |
 
-- **Continuous Servo Options** 
+- **Continuous Servo Options**
 
   | Property | Type    | Value/Description       | Default | Required |
   |----------|---------|-------------------------|----------|----------|
   | deadband | Array   | `[ lower, upper ]`. The deadband/stop point of the servo.\* | `[90, 90]` | no |
 
   > \* Some continuous servos do not have a trim pot for fine tuning the stop point, instead they have a built-in "deadband" range, which should be documented but otherwise requires manual measurement.
-  > Examples: 
+  > Examples:
   > - [HSR-1425CR](https://www.servocity.com/html/hsr-1425cr__continuous_rotatio.html#.VktWWN-rTOQ)
   > - [Generic High Torque Continuous Rotation Servo](http://tinkersphere.com/motors-wheels/241-high-torque-continuous-rotation-servo-4kg.html)
 
@@ -75,7 +75,7 @@ See also:
 
 ```js
 // Create a standard servo...
-// 
+//
 //   - attached to pin 10
 //
 new five.Servo(10);
@@ -85,7 +85,7 @@ new five.Servo(10);
 
 ```js
 // Create a standard servo...
-// 
+//
 //   - attached to pin 10
 //   - centered
 //
@@ -99,7 +99,7 @@ new five.Servo({
 
 ```js
 // Create a standard servo...
-// 
+//
 //   - attached to pin 10
 //   - limited range of 45-135 degrees
 //
@@ -113,7 +113,7 @@ new five.Servo({
 
 ```js
 // Create a standard servo...
-// 
+//
 //   - attached to pin 10
 //   - starts at 120°
 //
@@ -127,7 +127,7 @@ new five.Servo({
 
 ```js
 // Create a standard servo...
-// 
+//
 //   - attached to pin 10
 //   - limited range of 45-135 degrees
 //   - starts at 120°
@@ -139,7 +139,7 @@ new five.Servo({
 });
 ```
 
-#### Continuous 
+#### Continuous
 
 ```js
 // Direct Constructor
@@ -158,7 +158,7 @@ new five.Servo({
 ```js
 // Create a multi-turn servo. 6 rotations = 2160 degrees
 // Note that this is not the same as a continuous rotation servo.
-// 
+//
 //   - attached to pin 10
 //
 new five.Servo({
@@ -167,14 +167,14 @@ new five.Servo({
 });
 ```
 
-![Standard or Continuous](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/servo.png)
+![Standard or Continuous](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/servo.png)
 
 
 #### Servo PCA9685
 
 ```js
 // Create a standard servo controlled via PCA9685...
-// 
+//
 //   - attached to pin 0 (of the PCA9685)
 //
 new five.Servo({
@@ -187,7 +187,7 @@ new five.Servo({
 
 ```js
 // Create a continuous servo controlled via PCA9685...
-// 
+//
 //   - attached to pin 0 (of the PCA9685)
 //
 new five.Servo.Continuous({
@@ -196,7 +196,7 @@ new five.Servo.Continuous({
 });
 ```
 
-![PCA9685](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/servo-PCA9685.png)
+![PCA9685](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/servo-PCA9685.png)
 
 
 ## Usage
@@ -225,7 +225,7 @@ var board = new five.Board();
 board.on("ready", function() {
 
   var servo = new five.Servo({
-    pin: 10, 
+    pin: 10,
     type: "continuous"
   });
 
@@ -243,7 +243,7 @@ var board = new five.Board();
 board.on("ready", function() {
 
   var servo = new five.Servo({
-    pin: 0, 
+    pin: 0,
     controller: "PCA9685",
     address: 0x41 // Defaults to 0x40
   });
@@ -277,10 +277,10 @@ board.on("ready", function() {
   // Set horn to 0degrees
   servo.min();
   ```
-  Or 
+  Or
   ```js
   var servo = new five.Servo({
-    pin: 10, 
+    pin: 10,
     range: [ 45, 135 ]
   });
 
@@ -295,10 +295,10 @@ board.on("ready", function() {
   // Set horn to 135°
   servo.max();
   ```
-  Or 
+  Or
   ```js
   var servo = new five.Servo({
-    pin: 10, 
+    pin: 10,
     range: [ 45, 135 ]
   });
 
@@ -314,10 +314,10 @@ board.on("ready", function() {
   // Set horn to 90degrees
   servo.center();
   ```
-  Or 
+  Or
   ```js
   var servo = new five.Servo({
-    pin: 10, 
+    pin: 10,
     range: [ 40, 80 ]
   });
 
@@ -356,8 +356,8 @@ board.on("ready", function() {
   ```
 
 - **sweep(options)** Sweep the servo between an (optional) explicit range, within an (optional) explicit interval, and  (optional) explicit steps (in degrees), repeatedly.
-  - `options`: An object containing: 
-    - `range`: An array containing `[low, high]` boundaries to sweep between. 
+  - `options`: An object containing:
+    - `range`: An array containing `[low, high]` boundaries to sweep between.
     - `interval`: The interval of a half sweep (eg. `low -> high`; a full sweep is `low -> high -> low`)
     - `step`: The size of each step in degrees.
     ```js
@@ -367,18 +367,18 @@ board.on("ready", function() {
     });
 
     servo.sweep({
-      range: [45, 135], 
+      range: [45, 135],
       interval: 1000,
     });
 
     servo.sweep({
-      range: [45, 135], 
+      range: [45, 135],
       interval: 1000,
       step: 10
     });
     ```
 
-- **stop()** Stop a moving servo. 
+- **stop()** Stop a moving servo.
   ```js
   var servo = new five.Servo(10);
 
@@ -389,20 +389,20 @@ board.on("ready", function() {
 - **cw(speed)** (Continuous only) Move a _continuous_ servo clockwise at speed, 0-1
   ```js
   var servo = new five.Servo({
-    pin: 10, 
+    pin: 10,
     type: "continuous"
   });
-  // full speed 
+  // full speed
   servo.cw(1);
   ```
 
 - **ccw(speed)** (Continuous only) Move a _continuous_ servo counter clockwise at speed, 0-1
   ```js
   var servo = new five.Servo({
-    pin: 10, 
+    pin: 10,
     type: "continuous"
   });
-  // full speed 
+  // full speed
   servo.ccw(1);
   ```
 
@@ -415,7 +415,7 @@ It's recommended to use a rotary potentiometer as the mechanism for determining 
 
 ## Troubleshooting
 
-If you are experiencing memory leak crashes when using your servo, make sure that you are not powering the servo directly from your board. Excessive power draw on the USB port causes such crashes. The following diagram shows an example of how to provide external power for servos: 
+If you are experiencing memory leak crashes when using your servo, make sure that you are not powering the servo directly from your board. Excessive power draw on the USB port causes such crashes. The following diagram shows an example of how to provide external power for servos:
 
 <img src="https://dl.dropboxusercontent.com/u/3531958/external-servo-power.png">
 

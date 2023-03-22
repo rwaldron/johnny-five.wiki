@@ -44,7 +44,7 @@ new five.IR.Proximity({
 });
 ```
 
-![IR.Proximity](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/ir-proximity.png)
+![IR.Proximity](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/ir-proximity.png)
 
 ## Usage
 ```js

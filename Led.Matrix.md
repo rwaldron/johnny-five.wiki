@@ -91,7 +91,7 @@ new five.Led.Matrix({
 });
 ```
 
-![Led.Matrix](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/led-matrix.png)
+![Led.Matrix](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/led-matrix.png)
 
 #### I2C HT16K33
 ```js
@@ -101,7 +101,7 @@ new five.Led.Matrix({
 });
 ```
 
-![Led.Matrix Mono Color](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/led-matrix-HT16K33.png)
+![Led.Matrix Mono Color](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/led-matrix-HT16K33.png)
 
 ```js
 // Led.Matrix HT16K33
@@ -111,7 +111,7 @@ new five.Led.Matrix({
 });
 ```
 
-![Led.Matrix Mono Color](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/led-matrix-HT16K33.png)
+![Led.Matrix Mono Color](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/led-matrix-HT16K33.png)
 
 #### I2C HT16K33 16x8
 ```js
@@ -123,7 +123,7 @@ new five.Led.Matrix({
 });
 ```
 
-![Led.Matrix HT16K33 16x8](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/led-matrix-HT16K33-16x8.png)
+![Led.Matrix HT16K33 16x8](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/led-matrix-HT16K33-16x8.png)
 
 
 

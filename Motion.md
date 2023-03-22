@@ -1,7 +1,7 @@
 The `Motion` class constructs an object that represents a single Motion Detection sensor.
 
 
-Supported Motion sensors: 
+Supported Motion sensors:
 
 - [Passive Infra-Red by Parallax](http://www.parallax.com/tabid/768/productid/83/default.aspx)
 - [Generic Passive Infra-Red, HC-SR501](http://www.amazon.com/HC-SR501-Sensor-Module-Pyroelectric-Infrared/dp/B007XQRKD4)
@@ -51,9 +51,9 @@ Supported Motion sensors:
 
 ## Component Initialization
 
-#### Passive InfraRed Motion 
+#### Passive InfraRed Motion
 
-This is the default controller. 
+This is the default controller.
 
 ```js
 // Pin only
@@ -65,7 +65,7 @@ var motion = new five.Motion({
 });
 ```
 
-![Motion](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/motion.png)
+![Motion](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/motion.png)
 
 #### GP2Y0D805Z0F
 
@@ -76,24 +76,24 @@ var motion = new five.Motion({
 });
 ```
 
-![Motion](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/motion-gp2y0d805z0f.png)
+![Motion](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/motion-gp2y0d805z0f.png)
 
 
 #### GP2Y0D810Z0F and GP2Y0D815Z0F
 
 ```js
 var motion = new five.Motion({
-  controller: "GP2Y0D810Z0F", 
+  controller: "GP2Y0D810Z0F",
   pin: "A0"
 });
 
 var motion = new five.Motion({
-  controller: "GP2Y0D815Z0F", 
+  controller: "GP2Y0D815Z0F",
   pin: "A0"
 });
 ```
 
-![Motion](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/GP2Y0D810Z0F.png)
+![Motion](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/GP2Y0D810Z0F.png)
 
 
 ## Usage
@@ -129,7 +129,7 @@ board.on("ready", function() {
 
 - **data** The "data" event is fired as frequently as the user defined freq will allow in milliseconds. ("data" replaced the "read" event)
 
-- **change** The "change" event is fired whenever a change within the motion detection field is observed. 
+- **change** The "change" event is fired whenever a change within the motion detection field is observed.
 
 - **motionstart** The "motionstart" event is fired when motion occurs within the observable range of the PIR/Motion/IR.Proximity sensor
 

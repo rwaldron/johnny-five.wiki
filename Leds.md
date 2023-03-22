@@ -1,6 +1,6 @@
 The `Leds` class constructs a collection object containing multiple Led objects. Any method called on an Leds object will be called on each member of the Leds object with the same parameters.
 
-See also: 
+See also:
 
 - [Led](https://github.com/rwaldron/johnny-five/wiki/led)
 
@@ -9,7 +9,7 @@ See also:
 
 - **numsOrObjects** An array of pins, Led parameter objects and/or Led objects:
   <span class="abbreviate-table">
-  
+
   | Property | Type           | Value/ Description                     | Default | Required |
   |----------|----------------|-----------------------|---------------------------------|----------|
   | numsOrObjects       | Array | An element for each Led. Any valid [Led parameters](https://github.com/rwaldron/johnny-five/wiki/led#parameters) will work  |  | yes       |
@@ -52,7 +52,7 @@ board.on("ready", function() {
 });
 ```
 
-![leds](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/led-array.png)
+![leds](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/led-array.png)
 
 Control a single Led in an Leds instance:
 ```js
@@ -86,7 +86,7 @@ board.on("ready", function() {
 });
 ```
 
-![Two Controllers](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/led-array-2-controllers.png)
+![Two Controllers](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/led-array-2-controllers.png)
 
 Using Led objects in Leds:
 ```js

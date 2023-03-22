@@ -1,6 +1,6 @@
 ![](http://i.gyazo.com/64310ac819ea06fe771101c95dbf8e96.png)
 
-The `Button` class constructs objects that represents a single Button attached to the physical board. 
+The `Button` class constructs objects that represents a single Button attached to the physical board.
 
 
 ## Parameters
@@ -46,17 +46,17 @@ The `Button` class constructs objects that represents a single Button attached t
 ```js
 new five.Button(2);
 ```
-![button breadboard](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/button.png)
+![button breadboard](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/button.png)
 
 #### Inverted
 
 ```js
 new five.Button({
-  pin: 2, 
+  pin: 2,
   invert: true
 });
 ```
-![button breadboard](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/button.png)
+![button breadboard](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/button.png)
 
 ### Usage
 ```js

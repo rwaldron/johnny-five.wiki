@@ -25,7 +25,7 @@ The `ShiftRegister` class constructs an object that represents a shift register.
 ## Component Initialization
 
 
-#### Default 
+#### Default
 
 ```js
 new five.ShiftRegister({
@@ -47,8 +47,8 @@ new five.ShiftRegister({
 new five.ShiftRegister([2, 3, 4]);
 ```
 
-![Shift Register](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/shift-register.png)
-![Shift Register Seven Segment](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/shift-register-seven-segment.png)
+![Shift Register](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/shift-register.png)
+![Shift Register Seven Segment](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/shift-register-seven-segment.png)
 
 #### Common Anode
 
@@ -70,7 +70,7 @@ new five.ShiftRegister({
 });
 ```
 
-![Shift Register Seven Segment Common Anode](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/shift-register-seven-segment-anode.png)
+![Shift Register Seven Segment Common Anode](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/shift-register-seven-segment-anode.png)
 
 ## Usage
 
@@ -117,25 +117,25 @@ board.on("ready", function() {
 
 - **clear()** Clear the register.
 
-- **display(number)** Display a number on a seven segment display. 
+- **display(number)** Display a number on a seven segment display.
   ```js
-  // Display a 1 on a single seven segment controlled 
+  // Display a 1 on a single seven segment controlled
   // by the shift register.
   register.display(1);
   ```
-- **display(string)** Display a number on a seven segment display, optionally including the decimal point. 
+- **display(string)** Display a number on a seven segment display, optionally including the decimal point.
   ```js
-  // Display a 1 on a single seven segment controlled 
+  // Display a 1 on a single seven segment controlled
   // by the shift register. The decimal point will also be lit
   register.display("1.");
 
-  // Display a 1 on a single seven segment controlled 
+  // Display a 1 on a single seven segment controlled
   // by the shift register. The decimal point will NOT be lit
   register.display("1");
   ```
 
-- **reset()** Reset the register. 
-- **send(B)** Send an 8-bit byte value to the shift register. 
+- **reset()** Reset the register.
+- **send(B)** Send an 8-bit byte value to the shift register.
 - **send([B1, B2])** Send an array of 8-bit byte values to the shift register.
 
 

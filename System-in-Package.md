@@ -89,7 +89,7 @@ new five.SIP({
 | ~~`temperature`~~ | ~~An instance of `Thermometer` class.~~ | ~~Yes~~ |
 
 
-![](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/multi-bmp180.png)
+![](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/multi-bmp180.png)
 
 
 #### HTU21D
@@ -111,10 +111,10 @@ new five.SIP({
 
 
 
-![HTU21D](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/temperature-HTU21D-F.png)
-![HTU21D](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/temperature-HTU21D.png)
-![HTU21D](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/tessel-temperature-HTU21D-F.png)
-![HTU21D](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/tessel-temperature-HTU21D.png)
+![HTU21D](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/temperature-HTU21D-F.png)
+![HTU21D](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/temperature-HTU21D.png)
+![HTU21D](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/tessel-temperature-HTU21D-F.png)
+![HTU21D](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/tessel-temperature-HTU21D.png)
 
 
 #### HIH6130
@@ -124,7 +124,7 @@ new five.SIP({
 });
 ```
 
-![HIH6130](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/multi-HIH6130.png)
+![HIH6130](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/multi-HIH6130.png)
 
 
 #### MPL115A2
@@ -143,7 +143,7 @@ new five.SIP({
 
 
 
-![](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/multi-mpl115a2.png)
+![](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/multi-mpl115a2.png)
 
 #### MPL3115A2
 
@@ -161,7 +161,7 @@ new five.SIP({
 | ~~`temperature`~~ | ~~An instance of `Thermometer` class.~~ | ~~Yes~~ |
 
 
-![](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/barometer-mpl3115a2.png)
+![](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/barometer-mpl3115a2.png)
 
 #### SI7020
 
@@ -201,7 +201,7 @@ new five.SIP({
 });
 ```
 
-![MS5611](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/multi-MS5611.png)
+![MS5611](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/multi-MS5611.png)
 
 | Property Name | Description | Read Only |
 |---------------| ----------- | ----------|
@@ -217,7 +217,7 @@ new five.SIP({
 });
 ```
 
-![TH02](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/multi-TH02.png)
+![TH02](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/multi-TH02.png)
 
 | Property Name | Description | Read Only |
 |---------------| ----------- | ----------|
@@ -232,7 +232,7 @@ new five.SIP({
 });
 ```
 
-![DHT11_I2C_NANO_BACKPACK](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/multi-DHT11_I2C_NANO_BACKPACK.png)
+![DHT11_I2C_NANO_BACKPACK](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/multi-DHT11_I2C_NANO_BACKPACK.png)
 
 | Property Name | Description | Read Only |
 |---------------| ----------- | ----------|
@@ -247,7 +247,7 @@ new five.SIP({
 });
 ```
 
-![DHT21_I2C_NANO_BACKPACK](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/multi-DHT21_I2C_NANO_BACKPACK.png)
+![DHT21_I2C_NANO_BACKPACK](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/multi-DHT21_I2C_NANO_BACKPACK.png)
 
 | Property Name | Description | Read Only |
 |---------------| ----------- | ----------|
@@ -262,7 +262,7 @@ new five.SIP({
 });
 ```
 
-![DHT22_I2C_NANO_BACKPACK](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/multi-DHT22_I2C_NANO_BACKPACK.png)
+![DHT22_I2C_NANO_BACKPACK](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/multi-DHT22_I2C_NANO_BACKPACK.png)
 
 | Property Name | Description | Read Only |
 |---------------| ----------- | ----------|

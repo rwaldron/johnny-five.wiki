@@ -164,7 +164,7 @@ new five.Proximity({
 });
 ```
 
-![Proximity](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/ir-proximity.png)
+![Proximity](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/ir-proximity.png)
 
 #### Analog GP2Y0A710K0F
 
@@ -175,7 +175,7 @@ new five.Proximity({
 });
 ```
 
-![Proximity](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/proximity-GP2Y0A710K0F.png)
+![Proximity](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/proximity-GP2Y0A710K0F.png)
 
 #### HCSR04/Parallax Ping \*
 
@@ -186,9 +186,9 @@ new five.Proximity({
 });
 ```
 
-![Ping](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/ping.png)
+![Ping](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/ping.png)
 
-> \* For Arduino boards, it is absolutely REQUIRED to flash your board with a special version of StandardFirmata (PingFirmata). Instructions are [here](#pingfirmata). 
+> \* For Arduino boards, it is absolutely REQUIRED to flash your board with a special version of StandardFirmata (PingFirmata). Instructions are [here](#pingfirmata).
 
 Alternatively also consider an I2C Backpack which will keep your firmata the same and allow you to use this sensor on alternative boards such as a Raspberry Pi, BeagleBone or other non-Arduino board.
 
@@ -231,7 +231,7 @@ new five.Proximity({
 });
 ```
 
-![Sonar](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/sonar.png)
+![Sonar](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/sonar.png)
 
 #### LIDAR-Lite
 
@@ -242,7 +242,7 @@ new five.Proximity({
 });
 ```
 
-![LIDAR](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/proximity-lidarlite.png)
+![LIDAR](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/proximity-lidarlite.png)
 
 
 #### SRF10
@@ -254,7 +254,7 @@ new five.Proximity({
 });
 ```
 
-![SRF10](https://github.com/rwaldron/johnny-five/raw/master/docs/breadboard/proximity-srf10.png)
+![SRF10](https://raw.githubusercontent.com/rwaldron/johnny-five/main/docs/breadboard/proximity-srf10.png)
 
 
 
@@ -290,7 +290,7 @@ board.on("ready", function() {
   });
 
   proximity.within([ 100, 200 ], "cm", function() {
-    
+
     // This is called when the proximity sensor's cm value falls within 100-200
 
   });
