@@ -1,6 +1,11 @@
-[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+# Installation
+Click the download button for your operating system:
 
-<!--extract-start:guides-->
+<p float="left">
+  <a href="https://github.com/cmdr2/stable-diffusion-ui/releases/latest/download/Easy-Diffusion-Linux.zip"><img src="https://github.com/cmdr2/stable-diffusion-ui/raw/main/media/download-linux.png" width="200" /></a>
+  <a href="https://github.com/cmdr2/stable-diffusion-ui/releases/latest/download/Easy-Diffusion-Mac.zip"><img src="https://github.com/cmdr2/stable-diffusion-ui/raw/main/media/download-mac.png" width="200" /></a>
+  <a href="https://bitbucket.org/AtomicSupport/updates/downloads/Releases.zip"><img src="https://github.com/cmdr2/stable-diffusion-ui/raw/main/media/download-win.png" width="200" /></a>
+</p>
 
 - **[Getting Started](https://github.com/rwaldron/johnny-five/wiki/Getting-Started)** Get Johnny-Five alive on your machine. ([es_ES][], [nl_NL][], [pt_BR][], [fr_FR][])
 - **[Prerequisites](https://github.com/rwaldron/johnny-five/wiki/Getting-Started#prerequisites)** Prerequisites for Linux, OSX, and Windows.
