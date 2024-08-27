@@ -3,7 +3,7 @@
 - At least an Arduino or compatible board (Uno, Mega, Leonardo, Fio, Pro, Pro Mini)
     - [Arduino UNO](http://arduino.cc/en/Main/arduinoBoardUno)
     - [Arduino Leonardo](http://arduino.cc/en/Main/arduinoBoardLeonardo)
-    - [Arduino MEGA](http://arduino.cc/en/Main/arduinoBoardMega)
+    - [Arduino MEGA](https://docs.arduino.cc/hardware/mega-2560/)
     - [Arduino FIO](http://arduino.cc/en/Main/ArduinoBoardFio)
     - [Arduino Pro](http://arduino.cc/en/Main/ArduinoBoardPro)
     - [Arduino Pro Mini](http://arduino.cc/en/Main/ArduinoBoardProMini)
