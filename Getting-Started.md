@@ -2,12 +2,12 @@
 
 - At least an Arduino or compatible board (Uno, Mega, Leonardo, Fio, Pro, Pro Mini)
     - [Arduino UNO](http://arduino.cc/en/Main/arduinoBoardUno)
-    - [Arduino Leonardo](http://arduino.cc/en/Main/arduinoBoardLeonardo)
+    - [Arduino Leonardo](https://docs.arduino.cc/hardware/leonardo/)
     - [Arduino MEGA](https://docs.arduino.cc/hardware/mega-2560/)
     - [Arduino FIO](http://arduino.cc/en/Main/ArduinoBoardFio)
     - [Arduino Pro](http://arduino.cc/en/Main/ArduinoBoardPro)
     - [Arduino Pro Mini](http://arduino.cc/en/Main/ArduinoBoardProMini)
-    - [TinyDuino](http://tiny-circuits.com/products/tinyduino/)
+    - [TinyDuino](https://tinycircuits.com/pages/tinyduino-overview)
 - [Sparkfun Inventor's Kit](https://www.sparkfun.com/products/11576?utm_source=j5) (Recommended for getting started)
 
 ### OSX
